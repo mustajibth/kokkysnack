@@ -1,0 +1,8 @@
+
+{
+  "name": "Kokky Snack Company Profile",
+  "description": "A modern company profile and product management system for Kokky Snack, featuring an AI-powered product description generator.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
